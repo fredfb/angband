@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Angband</string>
+    <string name="game_loading">Loading Angband...</string>
+    <string name="game_paused">Game Paused</string>
+    <string name="error_init">Failed to initialize game</string>
+    <string name="error_data">Game data files not found</string>
+
+    <!-- Control labels -->
+    <string name="ctrl_get">Get</string>
+    <string name="ctrl_drop">Drop</string>
+    <string name="ctrl_look">Look</string>
+    <string name="ctrl_inventory">Inventory</string>
+    <string name="ctrl_rest">Rest</string>
+    <string name="ctrl_search">Search</string>
+    <string name="ctrl_map">Map</string>
+    <string name="ctrl_character">Character</string>
+    <string name="ctrl_magic">Magic</string>
+    <string name="ctrl_equipment">Equipment</string>
+    <string name="ctrl_menu">Menu</string>
+
+    <!-- Context menu -->
+    <string name="menu_equip">Equip/Wield</string>
+    <string name="menu_use">Use</string>
+    <string name="menu_destroy">Destroy</string>
+    <string name="menu_inspect">Inspect</string>
+    <string name="menu_target">Target</string>
+    <string name="menu_fire">Fire/Throw</string>
+    <string name="menu_close">Close Menu</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_quit_title">Quit Game?</string>
+    <string name="dialog_quit_message">Are you sure you want to quit?</string>
+    <string name="dialog_save_title">Save Game?</string>
+    <string name="dialog_save_message">Do you want to save your progress?</string>
+    <string name="button_yes">Yes</string>
+    <string name="button_no">No</string>
+    <string name="button_cancel">Cancel</string>
+</resources>

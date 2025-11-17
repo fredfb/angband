@@ -1,0 +1,39 @@
+# Android-specific CMake configuration
+#
+# This file should be included by the main CMakeLists.txt when building for Android
+# It configures the native library with Android-specific sources and settings.
+
+IF(ANDROID)
+    MESSAGE(STATUS "Configuring Android build")
+
+    # Android sources
+    SET(ANDROID_SOURCES
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/main-android.c
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/android/android-controls.c
+    )
+
+    # Add Android sources to the main executable/library
+    LIST(APPEND ANGBAND_SOURCES ${ANDROID_SOURCES})
+
+    # Android include directories
+    INCLUDE_DIRECTORIES(
+        ${CMAKE_CURRENT_SOURCE_DIR}/src
+        ${CMAKE_CURRENT_SOURCE_DIR}/src/android
+    )
+
+    # Link with Android libraries
+    FIND_LIBRARY(ANDROID_LOG_LIBRARY log)
+    FIND_LIBRARY(ANDROID_LIBRARY android)
+
+    TARGET_LINK_LIBRARIES(${PROJECT_NAME}
+        ${ANDROID_LOG_LIBRARY}
+        ${ANDROID_LIBRARY}
+    )
+
+    # For Android, build as a shared library
+    SET_TARGET_PROPERTIES(${PROJECT_NAME} PROPERTIES
+        LIBRARY_OUTPUT_NAME "angband"
+    )
+
+    MESSAGE(STATUS "Android build configured successfully")
+ENDIF()
